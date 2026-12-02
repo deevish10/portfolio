@@ -41,7 +41,7 @@ export const education: EducationItem[] = [
     {
         year: "2022 – 2025",
         degree: "B.Sc. Computer Science (Artificial Intelligence & Data Science)",
-        institution: "VET Institute of Arts and Science, Erode",
+        institution: "VET Institute of Arts and Science",
         grade: "CGPA: 7.6"
     },
     {
