@@ -10,10 +10,9 @@ const About: React.FC = () => {
             <div className="about-content glass">
                 <div className="about-text">
                     <p>
-                        I am a <span className="highlight">goal-oriented MCA student &amp; Computer Science graduate</span>{' '}
-                        looking to work in an esteemed organization that provides challenging
-                        opportunities for growth and development. I am passionate and willing to learn new technologies
-                        and skills required for the field of work.
+                        A <span className="highlight">Goal-oriented graduate</span> looking to work in an esteemed
+                        organization which provides me challenging opportunities for growth and development. I’m
+                        passionate and willing to learn new technologies and skills required for the field of work.
                     </p>
 
                     <div className="education-timeline">
