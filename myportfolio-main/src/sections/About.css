@@ -38,7 +38,7 @@
 .edu-item::before {
     content: '';
     position: absolute;
-    left: 95px;
+    left: 110px;
     top: 5px;
     width: 12px;
     height: 12px;
@@ -50,7 +50,7 @@
 .edu-item::after {
     content: '';
     position: absolute;
-    left: 100px;
+    left: 115px;
     top: 20px;
     width: 2px;
     height: calc(100% + 1rem);
@@ -64,7 +64,7 @@
 }
 
 .year {
-    min-width: 80px;
+    min-width: 95px;
     font-weight: 700;
     color: var(--primary-color);
     text-align: right;
@@ -86,7 +86,56 @@
     font-weight: 600;
 }
 
+.about-extras {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--glass-border);
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.extra-block h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.extra-block h4 {
+    font-size: 1.05rem;
+    color: var(--primary-color);
+    margin-bottom: 0.4rem;
+}
+
+.extra-block p {
+    margin-bottom: 0;
+    font-size: 0.98rem;
+}
+
+.extra-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.chip-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.info-chip {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 242, 255, 0.25);
+    color: var(--text-primary);
+    padding: 0.35rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
 @media (max-width: 600px) {
+    .extra-meta {
+        grid-template-columns: 1fr;
+    }
     .edu-item {
         flex-direction: column;
         gap: 0.5rem;

@@ -1,47 +1,127 @@
+export interface Project {
+    id: number;
+    title: string;
+    description: string;
+    highlights: string[];
+    tags: string[];
+}
 
-export const projects = [
+export interface Skill {
+    name: string;
+    level: number;
+    category: string;
+}
+
+export interface EducationItem {
+    year: string;
+    degree: string;
+    institution: string;
+    grade: string;
+}
+
+export const profile = {
+    name: "Deepak Vishakan K M",
+    location: "Tamil Nadu, India",
+    phone: "8675014674",
+    email: "deevish07@gmail.com",
+    linkedin: "https://www.linkedin.com/in/deevish",
+    linkedinLabel: "linkedin.com/in/deevish",
+    github: "https://github.com/deevish10",
+    githubLabel: "github.com/deevish10",
+    objective:
+        "A Goal-oriented graduate looking to work in an esteemed organization which provides me challenging opportunities for growth and development. I’m passionate and willing to learn new technologies and skills required for the field of work."
+};
+
+export const education: EducationItem[] = [
     {
-        id: 1,
-        title: "File Sharing PC to Mobile",
-        description: "A Python-based application that facilitates straightforward file transfer between a computer and mobile phone over Wi-Fi using QR codes, enhancing efficiency.",
-        tags: ["Python", "Networking", "QR Code"],
-        link: "#"
+        year: "2025 – 2027",
+        degree: "Master of Computer Application (MCA)",
+        institution: "K.S.Rangasamy College of Technology",
+        grade: "Currently Pursuing | CGPA: 8.0"
     },
     {
-        id: 2,
-        title: "Blood Donation App",
-        description: "A mobile application leveraging AI tools to revolutionize blood donation by efficiently connecting donors and recipients, ensuring timely access to safe blood supplies.",
-        tags: ["AI", "Mobile App", "Healthcare"],
-        link: "#"
+        year: "2022 – 2025",
+        degree: "B.Sc. Computer Science (Artificial Intelligence & Data Science)",
+        institution: "VET Institute of Arts and Science, Erode",
+        grade: "CGPA: 7.6"
     },
     {
-        id: 3,
-        title: "Voice Assistant",
-        description: "A virtual assistant built with Python libraries for speech recognition and text-to-speech. Features include Wikipedia queries, YouTube playback, and time/date information.",
-        tags: ["Python", "NLP", "Automation"],
-        link: "#"
+        year: "2022",
+        degree: "Higher Secondary Certificate (HSC)",
+        institution: "Carmel Matric Higher Secondary School",
+        grade: "63%"
     },
     {
-        id: 4,
-        title: "Quiz Game",
-        description: "An interactive quiz game developed using Python allowing players to test their knowledge across various topics.",
-        tags: ["Python", "Game Dev"],
-        link: "#"
+        year: "2020",
+        degree: "SSLC",
+        institution: "Carmel Matric Higher Secondary School",
+        grade: "58%"
     }
 ];
 
-export const skills = [
-    { name: "Python", level: 90, category: "Languages" },
-    { name: "C / C++", level: 80, category: "Languages" },
-    { name: "MySQL", level: 75, category: "Database" },
-    { name: "AI & NLP", level: 70, category: "Concepts" },
-    { name: "Linux OS", level: 65, category: "Tools" } // Based on Industrial Visit
+export const industrialVisit = {
+    company: "Spectrum Software Solutions",
+    details: "Learned Linux OS configuration, networking basics, user management, and data storage optimization."
+};
+
+export const languages = ["English", "Tamil", "French"];
+
+export const interests = ["Photography", "Dancing", "Music", "Traveling", "Cricket"];
+
+export const projects: Project[] = [
+    {
+        id: 1,
+        title: "File Sharing from PC to Mobile Using QR Code",
+        description:
+            "Developed a Python-based solution for wireless file transfer using QR technology, enabling efficient file sharing between devices over Wi-Fi.",
+        highlights: [
+            "Developed a Python-based solution for wireless file transfer using QR technology.",
+            "Enabled efficient file sharing between devices over Wi-Fi."
+        ],
+        tags: ["Python", "QR Code", "Wi-Fi Networking"]
+    },
+    {
+        id: 2,
+        title: "Blood Donation Mobile Application",
+        description:
+            "Designed an AI-assisted application concept connecting donors and recipients to improve accessibility and response time for blood requirements.",
+        highlights: [
+            "Designed an AI-assisted application concept connecting donors and recipients.",
+            "Improved accessibility and response time for blood requirements."
+        ],
+        tags: ["AI", "Mobile App", "Healthcare"]
+    },
+    {
+        id: 3,
+        title: "KSR Smart Bus for Tracking College Bus",
+        description:
+            "Developed a smart college bus tracking application using Google AI Studio with live GPS tracking and smart transport monitoring concepts.",
+        highlights: [
+            "Developed a smart college bus tracking application using Google AI Studio.",
+            "Implemented live GPS tracking and smart transport monitoring concepts."
+        ],
+        tags: ["Google AI Studio", "GPS Tracking", "Smart Transport"]
+    }
+];
+
+export const skills: Skill[] = [
+    { name: "Python", level: 90, category: "Programming" },
+    { name: "C / C++", level: 80, category: "Programming" },
+    { name: "HTML & CSS", level: 80, category: "Web Technologies" },
+    { name: "Android Studio", level: 75, category: "Mobile App Dev" },
+    { name: "Basic AI Tools", level: 80, category: "Tools & Concepts" },
+    { name: "Office Automation (COA)", level: 85, category: "Tools & Concepts" },
+    { name: "Linux Fundamentals", level: 70, category: "Operating Systems" },
+    { name: "Tamil & English Higher", level: 90, category: "Typing Skills" }
 ];
 
 export const certifications = [
-    "Python Developer Course - MSME Development",
-    "Machine Learning NLP Course - MSME Technology Certificate",
-    "Type-Writing English Higher - First Class",
-    "Type-Writing Tamil Higher - Distinction",
+    "Python Developer Course – MSME Development",
+    "Machine Learning & NLP Course – MSME Development",
+    "NPTEL – The Joy of Computing Using Python",
+    "Mind Luster – Big Data Analytics",
+    "be10x – AI Tools and ChatGPT Workshop",
+    "Typewriting English Higher – First Class",
+    "Typewriting Tamil Higher – Distinction",
     "Computer on Office Automation (COA)"
 ];

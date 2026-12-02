@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { profile } from '../data/content';
 import './Navbar.css';
 
 const Navbar: React.FC = () => {
@@ -16,7 +17,7 @@ const Navbar: React.FC = () => {
         <nav className={`navbar ${scrolled ? 'scrolled glass' : ''}`}>
             <div className="navbar-container">
                 <a href="#home" className="logo">
-                    Deepak Vishakan KM
+                    {profile.name}
                 </a>
 
                 <ul className="nav-links">
