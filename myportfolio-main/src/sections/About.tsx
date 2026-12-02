@@ -1,5 +1,5 @@
 import React from 'react';
-import { education, industrialVisit, interests, languages, profile } from '../data/content';
+import { education, industrialVisit, interests, languages } from '../data/content';
 import './About.css';
 
 const About: React.FC = () => {
@@ -11,7 +11,7 @@ const About: React.FC = () => {
                 <div className="about-text">
                     <p>
                         I am a <span className="highlight">goal-oriented MCA student &amp; Computer Science graduate</span>{' '}
-                        based in {profile.location}, looking to work in an esteemed organization that provides challenging
+                        looking to work in an esteemed organization that provides challenging
                         opportunities for growth and development. I am passionate and willing to learn new technologies
                         and skills required for the field of work.
                     </p>

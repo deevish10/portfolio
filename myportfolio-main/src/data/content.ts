@@ -21,7 +21,6 @@ export interface EducationItem {
 
 export const profile = {
     name: "Deepak Vishakan K M",
-    location: "Tamil Nadu, India",
     phone: "8675014674",
     email: "deevish07@gmail.com",
     linkedin: "https://www.linkedin.com/in/deevish",

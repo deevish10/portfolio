@@ -24,10 +24,6 @@ const Contact: React.FC = () => {
                             <span className="icon">📞</span>
                             <span>{profile.phone}</span>
                         </a>
-                        <div className="contact-item">
-                            <span className="icon">📍</span>
-                            <span>{profile.location}</span>
-                        </div>
                         <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="contact-item">
                             <span className="icon">🔗</span>
                             <span>{profile.linkedinLabel}</span>
